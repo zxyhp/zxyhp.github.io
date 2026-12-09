@@ -46,7 +46,7 @@ My research interest includes neural machine translation and computer vision. I 
 
 **Xinyi Zheng**\*, Ningke Li\*, Xiaokun Luan, Kailong Wang#, Ling Shi, Meng Sun, Haoyu Wang
 
-- 123
+*<span style="color:#00369f">\[ICSE 2026\]</span> The 48th IEEE/ACM International Conference on Software Engineering*
 
 </div>
 </div>
@@ -58,8 +58,7 @@ My research interest includes neural machine translation and computer vision. I 
 
 **Xinyi Zheng**\*, Chen Wei\*, Shenao Wang, Yanjie Zhao, Peiming Gao, Yuanchao Zhang, Kailong Wang, Haoyu Wang
 
-- 123.
-
+*<span style="color:#00369f">\[ASE 2024\]</span> The 39th IEEE/ACM International Conference on Automated Software Engineering, Industry Showcase*
 
 </div>
 </div>
