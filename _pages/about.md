@@ -24,13 +24,13 @@ My research interest includes neural machine translation and computer vision. I 
 
 # 🔥 News
 
-- [Dec 2026] Our paper on modeling and analyzing Agent Skills through rule–interaction applicability was accepted by SANER 2027 (Agentic AI4SE Track).
-- [Sep 2026] I received the National Scholarship.
-- [Dec 2025] Our paper on verifying multi-step LLM reasoning via automated theorem proving was accepted by ICSE 2026.
-- [Jul 2025] Our paper on testing image captioning systems was accepted by TOSEM.
-- [Aug 2024] Our paper on open-source software (OSS) supply chain security was accepted by ASE 2024 (Industry Showcase).
-- [Jun 2024] I received my B.Eng. degree from Huazhong University of Science and Technology.
-- [Oct 2023] I joined the SECURITY PRIDE Research Group.
+- **[Dec 2026]** Our paper on modeling and analyzing Agent Skills through rule–interaction applicability was accepted by SANER 2027 (Agentic AI4SE Track).
+- **[Sep 2026]** I received the National Scholarship.
+- **[Dec 2025]** Our paper on verifying multi-step LLM reasoning via automated theorem proving was accepted by ICSE 2026.
+- **[Jul 2025]** Our paper on testing image captioning systems was accepted by TOSEM.
+- **[Aug 2024]** Our paper on open-source software (OSS) supply chain security was accepted by ASE 2024 (Industry Showcase).
+- **[Jun 2024]** I received my B.Eng. degree from Huazhong University of Science and Technology.
+- **[Oct 2023]** I joined the SECURITY PRIDE Research Group.
 
 # 📝 Publications 
 
@@ -48,7 +48,7 @@ My research interest includes neural machine translation and computer vision. I 
 
 - [Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet](https://github.com), A, B, C, **CVPR 2020**
 
-# 📖 Education
+# 📖 Educations
 
 - 2024.09 - Present, Master's Student, Huazhong University of Science and Technology (HUST), Wuhan, China.
 - 2020.09 - 2024.06, B.Eng., Huazhong University of Science and Technology (HUST), Wuhan, China.
