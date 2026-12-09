@@ -46,7 +46,7 @@ My research interest includes neural machine translation and computer vision. I 
 
 **Xinyi Zheng**\*, Ningke Li\*, Xiaokun Luan, Kailong Wang#, Ling Shi, Meng Sun, Haoyu Wang
 
-- An automated theorem-proving-based framework for verifying multi-step LLM reasoning, translating natural language into first-order logic to detect hidden logical errors and systematically assess reasoning correctness across diverse benchmarks.
+- 123
 
 </div>
 </div>
