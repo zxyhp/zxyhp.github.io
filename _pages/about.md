@@ -44,7 +44,7 @@ My research interest includes neural machine translation and computer vision. I 
 <div class='paper-box-text' markdown="1">
 **Beyond Correctness: Exposing LLM-generated Logical Flaws in  Reasoning via Multi-step Automated Theorem Proving** [<span class="pdf">PDF</span>](https://arxiv.org/pdf/2512.23511) [<span class="doi">DOI</span>](https://dl.acm.org/doi/10.1145/3744916.3787820) [<span class="repo">Repo</span>](https://github.com/zxyhp/MATP)
 
-<u>**Xinyi Zheng**\*</u>, Ningke Li\*, Xiaokun Luan, Kailong Wang#, Ling Shi, Meng Sun, Haoyu Wang
+**<u>Xinyi Zheng</u>**\*, Ningke Li\*, Xiaokun Luan, Kailong Wang#, Ling Shi, Meng Sun, Haoyu Wang
 
 *<span style="color:#00369f">\[ICSE 2026\]</span> The 48th IEEE/ACM International Conference on Software Engineering*
 
@@ -59,7 +59,7 @@ My research interest includes neural machine translation and computer vision. I 
 
 **Towards Robust Detection of Open Source Software Supply Chain  Poisoning Attacks in Industry Environments** [<span class="pdf">PDF</span>](https://arxiv.org/pdf/2409.09356) [<span class="doi">DOI</span>](https://dl.acm.org/doi/abs/10.1145/3691620.3695262) [<span class="repo">Repo</span>](https://github.com/security-pride/OSCAR)
 
-<u>**Xinyi Zheng**\*</u>, Chen Wei\*, Shenao Wang, Yanjie Zhao, Peiming Gao, Yuanchao Zhang, Kailong Wang, Haoyu Wang
+**<u>Xinyi Zheng<\u>**\*, Chen Wei\*, Shenao Wang, Yanjie Zhao, Peiming Gao, Yuanchao Zhang, Kailong Wang, Haoyu Wang
 
 *<span style="color:#00369f">\[ASE 2024\]</span> The 39th IEEE/ACM International Conference on Automated Software Engineering, Industry Showcase*
 
@@ -67,7 +67,7 @@ My research interest includes neural machine translation and computer vision. I 
 </div>
 
 - **SPOLRE: Semantic Preserving Object Layout Reconstruction for Image Captioning System Testing** [<span class="pdf">PDF</span>](https://arxiv.org/pdf/2407.18512) [<span class="doi">DOI</span>](https://dl.acm.org/doi/10.1145/3748306)
-<br> Yi Liu, Guanyu Wang, <u>**Xinyi Zheng**</u>, Gelei Deng, Kailong Wang, Yang Liu, Haoyu Wang
+<br> Yi Liu, Guanyu Wang, **<u>Xinyi Zheng</u>**, Gelei Deng, Kailong Wang, Yang Liu, Haoyu Wang
 <br> *<span style="color:#00369f">\[TOSEM 2025\]</span> ACM Transactions on Software Engineering and Methodology*
 
 # 📖 Educations
