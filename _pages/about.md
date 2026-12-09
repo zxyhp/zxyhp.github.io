@@ -24,12 +24,12 @@ My research interest includes neural machine translation and computer vision. I 
 
 # 🔥 News
 
-- **[Dec 2026]** Our paper on modeling and analyzing Agent Skills was accepted by SANER 2027 (Agentic AI4SE).
-- **[Sep 2026]** I received the National Scholarship.
-- **[Dec 2025]** Our paper on verifying multi-step LLM reasoning via automated theorem proving was accepted by ICSE 2026.
-- **[Jul 2025]** Our paper on testing image captioning systems was accepted by TOSEM.
-- **[Aug 2024]** Our paper on open-source software supply chain security was accepted by ASE 2024 (Industry Showcase).
-- **[Jun 2024]** I received my B.Eng. degree from Huazhong University of Science and Technology.
+- **[Dec 2026]** Our paper on modeling and analyzing Agent Skills was accepted to SANER 2027 (Agentic AI4SE Track).
+- **[Sep 2026]** I was awarded the National Scholarship.
+- **[Dec 2025]** Our paper on verifying multi-step LLM reasoning through automated theorem proving was accepted to ICSE 2026.
+- **[Jul 2025]** Our paper on testing image captioning systems was accepted for publication in TOSEM.
+- **[Aug 2024]** Our paper on OSS supply chain security was accepted to ASE 2024 (Industry Showcase).
+- **[Jun 2024]** I received my B.Eng. degree from Huazhong University of Science and Technology (HUST).
 - **[Oct 2023]** I joined the SECURITY PRIDE Research Group.
 
 # 📝 Publications 
@@ -72,7 +72,7 @@ My research interest includes neural machine translation and computer vision. I 
 
 - **Which Rules Govern Which Actions: Specification Modeling of Agent Skills** 
 <br> Xiaokun Luan, **<u>Xinyi Zheng</u>**, Feiran Lei, Guanzhang Yue, Jin Song Dong, Meng Sun, Kailong Wang
-<br> *<span style="color:#00369f">\[SANER 2027\]</span> The 34th IEEE International Conference on Software Analysis, Evolution and Reengineering, Agentic AI4SE*
+<br> *<span style="color:#00369f">\[SANER 2027\]</span> The 34th IEEE International Conference on Software Analysis, Evolution and Reengineering, Agentic AI4SE Track*
 
 # 📖 Educations
 
