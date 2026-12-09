@@ -42,7 +42,7 @@ My research interest includes neural machine translation and computer vision. I 
   <img src='images/500x300.png' alt="sym" width="100%"></div>
 </div>
 <div class='paper-box-text' markdown="1">
-**Beyond Correctness: Exposing LLM-generated Logical Flaws in  Reasoning via Multi-step Automated Theorem Proving** [<span class="doi">DOI</span>](https://dl.acm.org/doi/10.1145/3744916.3787820) [<span class="repo">Repo</span>](https://github.com/zxyhp/MATP)
+**Beyond Correctness: Exposing LLM-generated Logical Flaws in  Reasoning via Multi-step Automated Theorem Proving** [<span class="pdf">PDF</span>](https://arxiv.org/pdf/2512.23511) [<span class="doi">DOI</span>](https://dl.acm.org/doi/10.1145/3744916.3787820) [<span class="repo">Repo</span>](https://github.com/zxyhp/MATP)
 
 **Xinyi Zheng**\*, Ningke Li\*, Xiaokun Luan, Kailong Wang#, Ling Shi, Meng Sun, Haoyu Wang
 
@@ -54,18 +54,19 @@ My research interest includes neural machine translation and computer vision. I 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ASE 2024 (Industry Showcase)</div><img src='images/500x300.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[Towards Robust Detection of Open Source Software Supply Chain  Poisoning Attacks in Industry Environments](https://dl.acm.org/doi/abs/10.1145/3691620.3695262)
+**Towards Robust Detection of Open Source Software Supply Chain  Poisoning Attacks in Industry Environments** [<span class="pdf">PDF</span>](https://arxiv.org/pdf/2409.09356) [<span class="doi">DOI</span>](https://dl.acm.org/doi/abs/10.1145/3691620.3695262) [<span class="repo">Repo</span>](https://github.com/security-pride/OSCAR)
 
 **Xinyi Zheng**\*, Chen Wei\*, Shenao Wang, Yanjie Zhao, Peiming Gao, Yuanchao Zhang, Kailong Wang, Haoyu Wang
 
 - 123.
 
-[\[Code\]](https://github.com/security-pride/OSCAR)
 
 </div>
 </div>
 
-- [Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet](https://github.com), A, B, C, **CVPR 2020**
+- **SPOLRE: Semantic Preserving Object Layout Reconstruction for Image Captioning System Testing** [<span class="pdf">PDF</span>](https://arxiv.org/pdf/2407.18512) [<span class="doi">DOI</span>](https://dl.acm.org/doi/10.1145/3748306)
+<br> Yi Liu, Guanyu Wang, **Xinyi Zheng**, Gelei Deng, Kailong Wang, Yang Liu, Haoyu Wang
+<br> *<span style="color:#cd3278">\[TOSEM 2025\]</span> ACM Transactions on Software Engineering and Methodology
 
 # 📖 Educations
 
