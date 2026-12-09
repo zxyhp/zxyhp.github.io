@@ -38,7 +38,7 @@ My research interest includes neural machine translation and computer vision. I 
 
 <div class='paper-box'><div class='paper-box-image'>
 <div>
-  <!-- <div class="badge">ICSE 2026</div> -->
+  <div class="badge">ICSE</div>
   <img src='images/matp.png' alt="sym" width="100%"></div>
 </div>
 <div class='paper-box-text' markdown="1">
@@ -52,7 +52,7 @@ My research interest includes neural machine translation and computer vision. I 
 </div>
 
 <div class='paper-box'><div class='paper-box-image'><div>
-  <!-- <div class="badge">ASE 2024</div> -->
+  <div class="badge">ASE</div>
   <img src='images/oscar.png' alt="sym" width="100%"></div>
 </div>
 <div class='paper-box-text' markdown="1">
