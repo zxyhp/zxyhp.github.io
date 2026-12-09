@@ -59,7 +59,7 @@ My research interest includes neural machine translation and computer vision. I 
 
 **Towards Robust Detection of Open Source Software Supply Chain  Poisoning Attacks in Industry Environments** [<span class="pdf">PDF</span>](https://arxiv.org/pdf/2409.09356) [<span class="doi">DOI</span>](https://dl.acm.org/doi/abs/10.1145/3691620.3695262) [<span class="repo">Repo</span>](https://github.com/security-pride/OSCAR)
 
-**<u>Xinyi Zheng<\u>**\*, Chen Wei\*, Shenao Wang, Yanjie Zhao, Peiming Gao, Yuanchao Zhang, Kailong Wang, Haoyu Wang
+**<u>Xinyi Zheng</u>**\*, Chen Wei\*, Shenao Wang, Yanjie Zhao, Peiming Gao, Yuanchao Zhang, Kailong Wang, Haoyu Wang
 
 *<span style="color:#00369f">\[ASE 2024\]</span> The 39th IEEE/ACM International Conference on Automated Software Engineering, Industry Showcase*
 
