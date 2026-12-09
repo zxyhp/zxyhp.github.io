@@ -44,7 +44,7 @@ My research interest includes neural machine translation and computer vision. I 
 
 # 📖 Education
 
-- *2024.09 - Present*, Graduate Student, Huazhong University of Science and Technology (HUST), Wuhan, China.
+- *2024.09 - Present*, Master's Student, Huazhong University of Science and Technology (HUST), Wuhan, China.
 - *2020.09 - 2024.06*, B.Eng., Huazhong University of Science and Technology (HUST), Wuhan, China.
 
 # 🎖 Honors and Awards
