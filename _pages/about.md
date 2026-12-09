@@ -19,13 +19,15 @@ redirect_from:
 
 Hello, I am Xinyi Zheng (郑心怡), a third-year Master's student in Cybersecurity at Huazhong University of Science and Technology (HUST). I am a member of the **SECURITY PRIDE** Research Group (**Security**, **Pri**vacy, and **De**pendability in Emerging Software Systems), under the supervision of Prof. [Meizhen Wang](https://faculty.hust.edu.cn/wangmeizhen1) and Prof. [Kailong Wang](https://wangklsg.github.io/). Previously, I received my B.Eng. degree from HUST in June 2024.
 
+My research interests primarily lie in **AI system reliability**. In particular, I am interested in leveraging formal methods and automated analysis techniques to test and verify AI systems, with the goal of improving their reliability, security, and trustworthiness. I also have research experience in **software supply chain security**.
+
 # 🔥 News
 
 - **[Dec 2026]** Our paper on modeling and analyzing Agent Skills was accepted to SANER 2027 (Agentic AI4SE Track).
 - **[Sep 2026]** I was awarded the National Scholarship.
 - **[Dec 2025]** Our paper on verifying multi-step LLM reasoning through automated theorem proving was accepted to ICSE 2026.
 - **[Jul 2025]** Our paper on testing image captioning systems was accepted for publication in TOSEM.
-- **[Aug 2024]** Our paper on OSS supply chain security was accepted to ASE 2024 (Industry Showcase).
+- **[Aug 2024]** Our paper on open-source software supply chain security was accepted to ASE 2024 (Industry Showcase).
 - **[Jun 2024]** I received my B.Eng. degree from Huazhong University of Science and Technology (HUST).
 - **[Oct 2023]** I joined the SECURITY PRIDE Research Group.
 
