@@ -52,7 +52,7 @@ My research interest includes neural machine translation and computer vision. I 
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICSE 2026</div><img src='images/500x300.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ASE 2024 (Industry Showcase)</div><img src='images/500x300.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Towards Robust Detection of Open Source Software Supply Chain  Poisoning Attacks in Industry Environments](https://dl.acm.org/doi/abs/10.1145/3691620.3695262)
