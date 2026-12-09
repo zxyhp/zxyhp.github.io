@@ -67,7 +67,7 @@ My research interest includes neural machine translation and computer vision. I 
 </div>
 
 - **SPOLRE: Semantic Preserving Object Layout Reconstruction for Image Captioning System Testing** [<span class="pdf">PDF</span>](https://arxiv.org/pdf/2407.18512) [<span class="doi">DOI</span>](https://dl.acm.org/doi/10.1145/3748306)
-<br> Yi Liu, Guanyu Wang, **<u>Xinyi Zheng</u>**, Gelei Deng, Kailong Wang, Yang Liu, Haoyu Wang
+<br> Yi Liu\*, Guanyu Wang\*, **<u>Xinyi Zheng</u>**, Gelei Deng, Kailong Wang, Yang Liu, Haoyu Wang
 <br> *<span style="color:#00369f">\[TOSEM 2025\]</span> ACM Transactions on Software Engineering and Methodology*
 
 # 📖 Educations
