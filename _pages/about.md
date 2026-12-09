@@ -24,7 +24,7 @@ My research interest includes neural machine translation and computer vision. I 
 
 # 🔥 News
 
-- **[Dec 2026]** Our paper on modeling and analyzing Agent Skills was accepted by SANER 2027 (Agentic AI4SE Track).
+- **[Dec 2026]** Our paper on modeling and analyzing Agent Skills was accepted by SANER 2027 (Agentic AI4SE).
 - **[Sep 2026]** I received the National Scholarship.
 - **[Dec 2025]** Our paper on verifying multi-step LLM reasoning via automated theorem proving was accepted by ICSE 2026.
 - **[Jul 2025]** Our paper on testing image captioning systems was accepted by TOSEM.
@@ -69,6 +69,10 @@ My research interest includes neural machine translation and computer vision. I 
 - **SPOLRE: Semantic Preserving Object Layout Reconstruction for Image Captioning System Testing** [<span class="pdf">PDF</span>](https://arxiv.org/pdf/2407.18512) [<span class="doi">DOI</span>](https://dl.acm.org/doi/10.1145/3748306)
 <br> Yi Liu\*, Guanyu Wang\*, **<u>Xinyi Zheng</u>**, Gelei Deng, Kailong Wang, Yang Liu, Haoyu Wang
 <br> *<span style="color:#00369f">\[TOSEM 2025\]</span> ACM Transactions on Software Engineering and Methodology*
+
+- **Which Rules Govern Which Actions: Specification Modeling of Agent Skills** 
+<br> Xiaokun Luan, **<u>Xinyi Zheng</u>**, Feiran Lei, Guanzhang Yue, Jin Song Dong, Meng Sun, Kailong Wang
+<br> *<span style="color:#00369f">\[SANER 2027\]</span> The 34th IEEE International Conference on Software Analysis, Evolution and Reengineering, Agentic AI4SE*
 
 # 📖 Educations
 
