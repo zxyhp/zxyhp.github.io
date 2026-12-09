@@ -47,6 +47,10 @@ My research interest includes neural machine translation and computer vision. I 
 - *2024.09 - Present*, Master's Student, Huazhong University of Science and Technology (HUST), Wuhan, China.
 - *2020.09 - 2024.06*, B.Eng., Huazhong University of Science and Technology (HUST), Wuhan, China.
 
-# 🎖 Honors and Awards
-- *2021.10* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2021.09* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+# 🏆 Honors and Awards
+
+- 2026 - National Scholarship, Ministry of Education of P.R. China
+- 2026 - Merit Student, Huazhong University of Science and Technology
+- 2025 - Merit Student, Huazhong University of Science and Technology
+- 2024 - Bronze Medal, China Collegiate Programming Contest (CCPC), Girls' Division
+- 2023 - Individual Third Prize, Group Programming Ladder Tournament (GPLT)
