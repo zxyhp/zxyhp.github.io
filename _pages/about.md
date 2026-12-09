@@ -43,7 +43,21 @@ My research interest includes neural machine translation and computer vision. I 
 
 **Xinyi Zheng**\*, Ningke Li\*, Xiaokun Luan, Kailong Wang#, Ling Shi, Meng Sun, Haoyu Wang
 
-- An automated theorem-proving-based framework for verifying multi-step LLM reasoning, translating natural language into first-order logic to detect hidden logical errors and systematically assess reasoning correctness across diverse benchmarks. 
+- An automated theorem-proving-based framework for verifying multi-step LLM reasoning, translating natural language into first-order logic to detect hidden logical errors and systematically assess reasoning correctness across diverse benchmarks.
+
+[\[Code\]](https://github.com/zxyhp/MATP)
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICSE 2026</div><img src='images/500x300.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Towards Robust Detection of Open Source Software Supply Chain  Poisoning Attacks in Industry Environments](https://dl.acm.org/doi/abs/10.1145/3691620.3695262)
+
+**Xinyi Zheng**\*, Chen Wei\*, Shenao Wang, Yanjie Zhao, Peiming Gao, Yuanchao Zhang, Kailong Wang, Haoyu Wang
+
+- 123.
+
+[\[Code\]](https://github.com/security-pride/OSCAR)
+
 </div>
 </div>
 
