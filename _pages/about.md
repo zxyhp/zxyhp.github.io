@@ -45,7 +45,7 @@ My research interests primarily lie in **AI system reliability**. In particular,
 
 **<u>Xinyi Zheng</u>**\*, Ningke Li\*, Xiaokun Luan, Kailong Wang#, Ling Shi, Meng Sun, Haoyu Wang
 
-*<span style="color:#00369f">\[ICSE 2026\]</span> The 48th IEEE/ACM International Conference on Software Engineering*
+*<span style="color:#00369f">\[ICSE 2026, CCF-A\]</span> The 48th IEEE/ACM International Conference on Software Engineering*
 
 </div>
 </div>
@@ -60,18 +60,18 @@ My research interests primarily lie in **AI system reliability**. In particular,
 
 **<u>Xinyi Zheng</u>**\*, Chen Wei\*, Shenao Wang, Yanjie Zhao, Peiming Gao, Yuanchao Zhang, Kailong Wang, Haoyu Wang
 
-*<span style="color:#00369f">\[ASE 2024\]</span> The 39th IEEE/ACM International Conference on Automated Software Engineering, Industry Showcase*
+*<span style="color:#00369f">\[ASE 2024, CCF-A\]</span> The 39th IEEE/ACM International Conference on Automated Software Engineering, Industry Showcase*
 
 </div>
 </div>
 
 - **SPOLRE: Semantic Preserving Object Layout Reconstruction for Image Captioning System Testing** [<span class="pdf">PDF</span>](https://arxiv.org/pdf/2407.18512) [<span class="doi">DOI</span>](https://dl.acm.org/doi/10.1145/3748306)
 <br> Yi Liu\*, Guanyu Wang\*, **<u>Xinyi Zheng</u>**, Gelei Deng, Kailong Wang, Yang Liu, Haoyu Wang
-<br> *<span style="color:#00369f">\[TOSEM 2025\]</span> ACM Transactions on Software Engineering and Methodology*
+<br> *<span style="color:#00369f">\[TOSEM 2025, CCF-A\]</span> ACM Transactions on Software Engineering and Methodology*
 
-- **Which Rules Govern Which Actions: Specification Modeling of Agent Skills** 
+- **Which Rules Govern Which Actions: Specification Modeling of Agent Skills** [<span class="pdf">PDF</span>](https://arxiv.org/pdf/2612.14628) [<span class="repo">Repo</span>](https://github.com/luan-xiaokun/remit)
 <br> Xiaokun Luan, **<u>Xinyi Zheng</u>**, Feiran Lei, Guanzhang Yue, Jin Song Dong, Meng Sun, Kailong Wang
-<br> *<span style="color:#00369f">\[SANER 2027\]</span> The 34th IEEE International Conference on Software Analysis, Evolution and Reengineering, Agentic AI4SE Track*
+<br> *<span style="color:#00369f">\[SANER 2027, CCF-B\]</span> The 34th IEEE International Conference on Software Analysis, Evolution and Reengineering, Agentic AI4SE Track*
 
 # 📖 Educations
 
