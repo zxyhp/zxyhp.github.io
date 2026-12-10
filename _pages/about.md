@@ -65,9 +65,20 @@ My research interests primarily lie in **AI system reliability**. In particular,
 </div>
 </div>
 
-- **SPOLRE: Semantic Preserving Object Layout Reconstruction for Image Captioning System Testing** [<span class="pdf">PDF</span>](https://arxiv.org/pdf/2407.18512) [<span class="doi">DOI</span>](https://dl.acm.org/doi/10.1145/3748306)
-<br> Yi Liu\*, Guanyu Wang\*, **<u>Xinyi Zheng</u>**, Gelei Deng, Kailong Wang, Yang Liu, Haoyu Wang
-<br> *<span style="color:#00369f">\[TOSEM 2025, CCF-A\]</span> ACM Transactions on Software Engineering and Methodology*
+<div class='paper-box'><div class='paper-box-image'><div>
+  <!-- <div class="badge">TOSEM 2025</div> -->
+  <img src='images/spolre.png' alt="sym" width="100%"></div>
+</div>
+<div class='paper-box-text' markdown="1">
+
+**SPOLRE: Semantic Preserving Object Layout Reconstruction for Image Captioning System Testing** [<span class="pdf">PDF</span>](https://arxiv.org/pdf/2407.18512) [<span class="doi">DOI</span>](https://dl.acm.org/doi/10.1145/3748306)
+
+Yi Liu\*, Guanyu Wang\*, **<u>Xinyi Zheng</u>**, Gelei Deng, Kailong Wang, Yang Liu, Haoyu Wang
+
+*<span style="color:#00369f">\[TOSEM 2025, CCF-A\]</span> ACM Transactions on Software Engineering and Methodology*
+
+</div>
+</div>
 
 - **Which Rules Govern Which Actions: Specification Modeling of Agent Skills** [<span class="pdf">PDF</span>](https://arxiv.org/pdf/2612.14628) [<span class="repo">Repo</span>](https://github.com/luan-xiaokun/remit)
 <br> Xiaokun Luan, **<u>Xinyi Zheng</u>**, Feiran Lei, Guanzhang Yue, Jin Song Dong, Meng Sun, Kailong Wang
