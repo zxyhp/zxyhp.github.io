@@ -35,6 +35,21 @@ My research interests primarily lie in **AI system reliability**. In particular,
 
 **(\* Equal Contribution)**
 
+<div class='paper-box'><div class='paper-box-image'><div>
+  <!-- <div class="badge">SANER 2027</div> -->
+  <img src='images/remit.png' alt="sym" width="100%"></div>
+</div>
+<div class='paper-box-text' markdown="1">
+
+**Which Rules Govern Which Actions: Specification Modeling of Agent Skills** [<span class="pdf">PDF</span>](https://arxiv.org/pdf/2612.14628) [<span class="repo">Repo</span>](https://github.com/luan-xiaokun/remit)
+
+Xiaokun Luan, **<u>Xinyi Zheng</u>**, Feiran Lei, Guanzhang Yue, Jin Song Dong, Meng Sun, Kailong Wang
+
+*<span style="color:#00369f">\[SANER 2027, CCF-B\]</span> The 34th IEEE International Conference on Software Analysis, Evolution and Reengineering, Agentic AI4SE Track*
+
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'>
 <div>
   <!-- <div class="badge">ICSE 2026</div> -->
@@ -46,21 +61,6 @@ My research interests primarily lie in **AI system reliability**. In particular,
 **<u>Xinyi Zheng</u>**\*, Ningke Li\*, Xiaokun Luan, Kailong Wang#, Ling Shi, Meng Sun, Haoyu Wang
 
 *<span style="color:#00369f">\[ICSE 2026, CCF-A\]</span> The 48th IEEE/ACM International Conference on Software Engineering*
-
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image'><div>
-  <!-- <div class="badge">ASE 2024</div> -->
-  <img src='images/oscar.png' alt="sym" width="100%"></div>
-</div>
-<div class='paper-box-text' markdown="1">
-
-**Towards Robust Detection of Open Source Software Supply Chain  Poisoning Attacks in Industry Environments** [<span class="pdf">PDF</span>](https://arxiv.org/pdf/2409.09356) [<span class="doi">DOI</span>](https://dl.acm.org/doi/abs/10.1145/3691620.3695262) [<span class="repo">Repo</span>](https://github.com/security-pride/OSCAR)
-
-**<u>Xinyi Zheng</u>**\*, Chen Wei\*, Shenao Wang, Yanjie Zhao, Peiming Gao, Yuanchao Zhang, Kailong Wang, Haoyu Wang
-
-*<span style="color:#00369f">\[ASE 2024, CCF-A\]</span> The 39th IEEE/ACM International Conference on Automated Software Engineering, Industry Showcase*
 
 </div>
 </div>
@@ -80,9 +80,21 @@ Yi Liu\*, Guanyu Wang\*, **<u>Xinyi Zheng</u>**, Gelei Deng, Kailong Wang, Yang 
 </div>
 </div>
 
-- **Which Rules Govern Which Actions: Specification Modeling of Agent Skills** [<span class="pdf">PDF</span>](https://arxiv.org/pdf/2612.14628) [<span class="repo">Repo</span>](https://github.com/luan-xiaokun/remit)
-<br> Xiaokun Luan, **<u>Xinyi Zheng</u>**, Feiran Lei, Guanzhang Yue, Jin Song Dong, Meng Sun, Kailong Wang
-<br> *<span style="color:#00369f">\[SANER 2027, CCF-B\]</span> The 34th IEEE International Conference on Software Analysis, Evolution and Reengineering, Agentic AI4SE Track*
+<div class='paper-box'><div class='paper-box-image'><div>
+  <!-- <div class="badge">ASE 2024</div> -->
+  <img src='images/oscar.png' alt="sym" width="100%"></div>
+</div>
+<div class='paper-box-text' markdown="1">
+
+**Towards Robust Detection of Open Source Software Supply Chain  Poisoning Attacks in Industry Environments** [<span class="pdf">PDF</span>](https://arxiv.org/pdf/2409.09356) [<span class="doi">DOI</span>](https://dl.acm.org/doi/abs/10.1145/3691620.3695262) [<span class="repo">Repo</span>](https://github.com/security-pride/OSCAR)
+
+**<u>Xinyi Zheng</u>**\*, Chen Wei\*, Shenao Wang, Yanjie Zhao, Peiming Gao, Yuanchao Zhang, Kailong Wang, Haoyu Wang
+
+*<span style="color:#00369f">\[ASE 2024, CCF-A\]</span> The 39th IEEE/ACM International Conference on Automated Software Engineering, Industry Showcase*
+
+</div>
+</div>
+
 
 # 📖 Educations
 
