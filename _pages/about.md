@@ -58,7 +58,7 @@ Xiaokun Luan, **<u>Xinyi Zheng</u>**, Feiran Lei, Guanzhang Yue, Jin Song Dong, 
 <div class='paper-box-text' markdown="1">
 **Beyond Correctness: Exposing LLM-generated Logical Flaws in  Reasoning via Multi-step Automated Theorem Proving** [<span class="pdf">PDF</span>](https://arxiv.org/pdf/2512.23511) [<span class="doi">DOI</span>](https://dl.acm.org/doi/10.1145/3744916.3787820) [<span class="repo">Repo</span>](https://github.com/zxyhp/MATP)
 
-**<u>Xinyi Zheng</u>**\*, Ningke Li\*, Xiaokun Luan, Kailong Wang#, Ling Shi, Meng Sun, Haoyu Wang
+**<u>Xinyi Zheng</u>**\*, Ningke Li\*, Xiaokun Luan, Kailong Wang, Ling Shi, Meng Sun, Haoyu Wang
 
 *<span style="color:#00369f">\[ICSE 2026, CCF-A\]</span> The 48th IEEE/ACM International Conference on Software Engineering*
 
